@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>🍲 Comedor Social NGE · Nueva Generación Emprendedora</title>
+  
+  <!-- ANTI-CACHÉ -->
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Open Sans', sans-serif; background: #f5f5f5; color: #1e1e1e; }
+    h1, h2, h3 { font-family: 'Montserrat', sans-serif; font-weight: 700; }
+    .btn-wsp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25d366;
+      color: white;
+      border-radius: 50px;
+      padding: 12px 20px;
+      font-weight: 600;
+      z-index: 1000;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .btn-nge {
+      background: #ff6b35;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 40px;
+      font-weight: 700;
+      transition: all 0.3s;
+      border: 2px solid #f4a261;
+    }
+    .btn-nge:hover {
+      background: #f4a261;
+      color: #ff6b35;
+      transform: scale(1.05);
+    }
+    #mobile-menu { display: none; }
+    #mobile-menu.mostrar { display: flex; }
+    .menu-hamburguesa { cursor: pointer; }
+    section { scroll-margin-top: 80px; }
+  </style>
+</head>
+<body class="bg-orange-50">
+
+<!-- WhatsApp flotante -->
+<a href="https://wa.me/573244913371?text=Hola%20quiero%20ser%20fundador%20del%20Comedor%20Social%20NGE" class="btn-wsp" target="_blank">
+  <i class="fab fa-whatsapp"></i> Quiero ser fundador
+</a>
+
+<div class="max-w-6xl mx-auto p-4 md:p-6">
+
+  <!-- NAVEGACIÓN (escritorio) -->
+  <nav class="hidden md:flex justify-between items-center bg-[#d94f14] text-white px-6 py-3 rounded-full mb-6 border-2 border-[#f6b83d] shadow-lg sticky top-4 z-50">
+    <div class="font-['Montserrat'] text-2xl font-bold" style="color: #f6b83d;">🍲 COMEDOR NGE</div>
+    <div class="flex gap-6">
+      <a href="#inicio" class="hover:text-[#f6b83d]">Inicio</a>
+      <a href="#proyecto" class="hover:text-[#f6b83d]">El Proyecto</a>
+      <a href="#fundadores" class="hover:text-[#f6b83d]">Fundadores</a>
+      <a href="#contacto" class="hover:text-[#f6b83d]">Contacto</a>
+      <a href="#" onclick="compartir()" class="hover:text-[#f6b83d]"><i class="fas fa-share-alt"></i> Compartir</a>
+    </div>
+  </nav>
+
+  <!-- MENÚ HAMBURGUESA (móvil) -->
+  <div class="md:hidden sticky top-4 z-50">
+    <div class="flex justify-between items-center bg-[#d94f14] text-white p-4 rounded-2xl mb-4 border-2 border-[#f6b83d]">
+      <span class="font-['Montserrat'] text-xl font-bold" style="color: #f6b83d;">🍲 COMEDOR NGE</span>
+      <button id="menu-btn" class="menu-hamburguesa text-2xl">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+    <div id="mobile-menu" class="bg-[#d94f14] text-white p-4 rounded-2xl flex-col gap-3 border-2 border-[#f6b83d] mb-4">
+      <a href="#inicio" class="block py-2 hover:text-[#f6b83d]">Inicio</a>
+      <a href="#proyecto" class="block py-2 hover:text-[#f6b83d]">El Proyecto</a>
+      <a href="#fundadores" class="block py-2 hover:text-[#f6b83d]">Fundadores</a>
+      <a href="#contacto" class="block py-2 hover:text-[#f6b83d]">Contacto</a>
+      <a href="#" onclick="compartir()" class="block py-2 hover:text-[#f6b83d]"><i class="fas fa-share-alt"></i> Compartir</a>
+    </div>
+  </div>
+
+  <!-- HERO con portada.png -->
+  <section id="inicio" class="mb-12">
+    <div class="relative h-[500px] md:h-[600px] rounded-3xl overflow-hidden border-4 border-[#f6b83d] shadow-2xl">
+      <img src="portada.png" alt="Comedor Social NGE" class="w-full h-full object-cover object-center">
+      <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black via-black/80 to-transparent pt-20 pb-10">
+        <div class="text-center text-white px-4">
+          <h1 class="text-4xl md:text-6xl font-bold mb-2" style="color: #f6b83d;">🍲 COMEDOR SOCIAL NGE</h1>
+          <p class="text-xl md:text-2xl mb-4">Almuerzos balanceados desde $7.000 · Construido por la comunidad</p>
+          <a href="#fundadores" class="btn-nge inline-block">QUIERO SER FUNDADOR</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EL PROYECTO (GUION) -->
+  <section id="proyecto" class="mb-12">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-8" style="color: #d94f14;">🍲 EL PROYECTO</h2>
+    <div class="bg-white p-8 rounded-3xl shadow-lg border-2 border-[#f6b83d]">
+      <p class="text-lg mb-4">¿Cansado de pagar 15 mil por un almuerzo que no te llena? ¿Cansado de ver a tus paisanos pasar necesidad mientras tú comes solo?</p>
+      <p class="text-lg mb-4">En Cúcuta, hay una realidad: los comedores baratos se acaban a las 2 de la tarde. Y los que no, cuestan un ojo de la cara.</p>
+      <p class="text-lg mb-4">Por eso nace el <strong>COMEDOR SOCIAL NGE</strong>. Un comedor construido POR migrantes, PARA migrantes, pero ABIERTO PARA TODOS.</p>
+      <p class="text-lg mb-4">No es caridad. Es solidaridad organizada.</p>
+      <p class="text-lg mb-2"><strong>¿Cómo funciona?</strong></p>
+      <ul class="list-disc pl-6 mb-4">
+        <li>Almuerzos balanceados a <strong>$7.000</strong></li>
+        <li>Compra al por mayor con restaurantes aliados</li>
+        <li>Sin fines de lucro. Todo lo que sobra se reinvierte</li>
+      </ul>
+      <p class="text-lg mb-4">Pero esto no lo hacemos solos. Necesitamos <strong>FUNDADORES</strong>. Personas como tú, que pongan desde $200.000 y se conviertan en ACCIONISTAS de este sueño.</p>
+    </div>
+  </section>
+
+  <!-- FUNDADORES -->
+  <section id="fundadores" class="mb-12">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-8" style="color: #d94f14;">👥 HACETE FUNDADOR</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-lg border-2 border-[#f6b83d] text-center">
+        <div class="text-4xl mb-2">🥉</div>
+        <h3 class="text-xl font-bold mb-2" style="color: #d94f14;">Fundador Pionero</h3>
+        <p class="text-3xl font-bold mb-2">$200.000</p>
+        <ul class="text-sm text-left mb-4">
+          <li>✅ Credencial digital</li>
+          <li>✅ 10% descuento vitalicio</li>
+          <li>✅ Nombre en lista de fundadores</li>
+        </ul>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg border-2 border-[#f6b83d] text-center">
+        <div class="text-4xl mb-2">🥈</div>
+        <h3 class="text-xl font-bold mb-2" style="color: #d94f14;">Fundador Benefactor</h3>
+        <p class="text-3xl font-bold mb-2">$500.000</p>
+        <ul class="text-sm text-left mb-4">
+          <li>✅ Todo lo anterior</li>
+          <li>✅ 15% descuento</li>
+          <li>✅ Nombre en placa física</li>
+        </ul>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow-lg border-2 border-[#f6b83d] text-center">
+        <div class="text-4xl mb-2">🥇</div>
+        <h3 class="text-xl font-bold mb-2" style="color: #d94f14;">Fundador Patrocinador</h3>
+        <p class="text-3xl font-bold mb-2">$1.000.000</p>
+        <ul class="text-sm text-left mb-4">
+          <li>✅ Todo lo anterior</li>
+          <li>✅ 20% descuento</li>
+          <li>✅ Mención en redes</li>
+        </ul>
+      </div>
+    </div>
+    <div class="text-center mt-6">
+      <a href="https://wa.me/573244913371?text=Quiero%20ser%20fundador%20del%20Comedor%20Social%20NGE" class="btn-nge inline-block">📱 CONTACTAR PARA SER FUNDADOR</a>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="mb-12">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-8" style="color: #d94f14;">📍 CONTACTO</h2>
+    <div class="bg-[#d94f14] text-white p-8 rounded-3xl border-4 border-[#f6b83d] text-center">
+      <p class="text-2xl mb-2">📞 324 491 3371</p>
+      <p class="text-lg mb-4">Cúcuta, Norte de Santander</p>
+      <p class="text-lg mb-6">Proyecto de la Nueva Generación Emprendedora</p>
+      <div class="flex justify-center gap-4">
+        <a href="https://wa.me/573244913371" class="bg-green-500 text-white px-6 py-3 rounded-full font-bold hover:bg-green-600">📱 WhatsApp</a>
+        <a href="#" onclick="compartir()" class="bg-[#f6b83d] text-[#d94f14] px-6 py-3 rounded-full font-bold hover:bg-white"><i class="fas fa-share-alt"></i> Compartir</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-6 text-gray-600 border-t-2 border-[#f6b83d]">
+    <p>© 2026 Comedor Social NGE · Nueva Generación Emprendedora</p>
+    <p class="mt-2 text-sm">Construido por la comunidad · Para la comunidad</p>
+  </footer>
+
+</div>
+
+<!-- QR -->
+<div class="max-w-xs mx-auto mb-8 p-4 bg-white rounded-2xl shadow-lg border-2 border-[#f6b83d] text-center">
+  <h3 class="font-bold text-[#d94f14] mb-2">📲 ESCANEA Y COMPARTE</h3>
+  <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://comedorsocialnge.netlify.app" alt="QR Comedor Social" class="mx-auto rounded-lg">
+  <p class="text-xs text-gray-600 mt-2">Compartí este código con tus contactos</p>
+</div>
+
+<script>
+  function compartir() {
+    if (navigator.share) {
+      navigator.share({
+        title: 'Comedor Social NGE',
+        text: 'Un comedor construido por la comunidad para la comunidad. Almuerzos desde $7.000. ¡Hacete fundador!',
+        url: 'https://comedorsocialnge.netlify.app'
+      });
+    } else {
+      navigator.clipboard.writeText('https://comedorsocialnge.netlify.app');
+      alert('✅ Link copiado al portapapeles. ¡Compartilo!');
+    }
+  }
+
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('mostrar'));
+  document.querySelectorAll('#mobile-menu a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('mostrar')));
+</script>
+
+</body>
+</html>
